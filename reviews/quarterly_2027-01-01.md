@@ -269,8 +269,11 @@ Four follow-through points:
 
 ```diff
    "ESG": {...
--          "yield": 5.0, "yield_note": "Trailing 12m distributions 0.0719 on ~1.43 (stockanalysis; issuer shows no history), ~5% for two years; may include capital. Quarterly review 2026-10-01."
-+          "yield": 5.8, "yield_note": "Trailing 12m distributions 0.0719 on 1.248 (31 Dec 2026), excluding the S$0.03 special paid 30 Oct 2026; may include capital. Quarterly review 2027-01-01."
+-          "yield": 5.0,
++          "yield": 5.8,
+           ...
+-          "yield_note": "Trailing 12m distributions 0.0719 on ~1.43 (stockanalysis; issuer shows no history), ~5% for two years; may include capital. Quarterly review 2026-10-01."
++          "yield_note": "Trailing 12m distributions 0.0719 on 1.248 (31 Dec 2026), excluding the S$0.03 special paid 30 Oct 2026; may include capital. Quarterly review 2027-01-01."
    "YLD": {...
 -          "yield": 4.5,
 +          "yield": 5.4, "yield_note": "Trailing 12m distributions 0.0761 on 1.407 (31 Dec 2026), excluding the S$0.03 special (ex 19 Oct 2026). Manager targets ~5% of NAV. Quarterly review 2027-01-01.",
